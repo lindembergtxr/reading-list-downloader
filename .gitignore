@@ -75,3 +75,6 @@ Pipfile.lock
 
 # Environment Variables
 .env
+
+# Local data
+data/
