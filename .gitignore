@@ -1,0 +1,77 @@
+# Byte-compiled / optimized / compressed files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+eggs/
+*.egg
+*.egg-info/
+.installed.cfg
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.tox/
+.pytest_cache/
+htmlcov/
+.coverage.*
+
+# Virtual environment
+.venv/
+venv/
+env/
+/venv
+/env
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.bak
+*~
+
+# OS generated files
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# MyPy
+.mypy_cache/
+
+# PyInstaller
+*.spec
+
+# Django
+*.log
+local_settings.py
+
+# Flask
+instance/
+
+# Poetry
+.poetry/
+
+# Pipenv
+Pipfile.lock
+
+# Data files
+*.sqlite3
+*.db
+
+# Environment Variables
+.env
