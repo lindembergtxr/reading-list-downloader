@@ -58,7 +58,7 @@ def _parse_reading_list(data: str) -> dict[str, str]:
     Returns:
         dict[str, str]
     """
-    filtered = [item for item in data if DOMAIN_URL in item['url']]
+    filtered = [item for item in data if 'url' in item and DOMAIN_URL in item['url']]
     
     parsed = list(map(_clean_url, filtered))
     
