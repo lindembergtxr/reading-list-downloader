@@ -42,6 +42,9 @@ def _save_data(data: list):
         None
     """
     
+    if not isinstance(data, list):
+        raise TypeError("Expected 'data' to be a list")
+    
     makedirs(OUTPUT_DIR, exist_ok=True)
 
     filepath = path.join(OUTPUT_DIR, READING_LIST_FILENAME)
